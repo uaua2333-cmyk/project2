@@ -4,7 +4,12 @@
 "id": 1,
 "name": "Daria",
 "surname": "Rudkovska"
-
+    },
+    {
+       "id": 3,
+       "name": "noelia",
+       "surname": "sinaukova",
+       "balance": "500"
     }
  ]
 
